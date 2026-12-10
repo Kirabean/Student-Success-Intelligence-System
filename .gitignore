@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Machine learning artifacts
+backend/saved_models/*.joblib
+
+# Database
+backend/*.db
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
